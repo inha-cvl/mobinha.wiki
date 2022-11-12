@@ -1,1 +1,1 @@
-Computer Vision Lab. @ Inha University
+[Computer Vision Lab.](http://vision.inha.ac.kr) @ [Inha University](https://www.inha.ac.kr/kr/index.do)
