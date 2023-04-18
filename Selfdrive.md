@@ -31,9 +31,9 @@ graph TD
     ├── long_test.py : gateway에 can제어 값이 제대로 넘어가는지 테스트 하는 Script
     └── test_control.py : gateway에 can제어 값이 제대로 넘어가는지 테스트 하는 Script
 
-* [Car](../wiki/selfdrive/car)
-* [Transceivers](../wiki/selfdrive/car/transceiver)
-* [Tests](../wiki/selfdirve/car/test)
+* [Car](../wiki/car)
+* [Transceivers](../wiki/transceivers)
+* [Tests](../wiki/car_tests)
 
 # Control
 # Perception
