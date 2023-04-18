@@ -16,9 +16,9 @@
     ├── long_test.py : gateway에 can제어 값이 제대로 넘어가는지 테스트 하는 Script
     └── test_control.py : gateway에 can제어 값이 제대로 넘어가는지 테스트 하는 Script
 
-* [Car](../wiki/car)
-* [Transceivers](../wiki/car/transceiver)
-* [Tests](../wiki/car/test)
+* [Car](../wiki/selfdirve/car)
+* [Transceivers](../wiki/selfdirve/car/transceiver)
+* [Tests](../wiki/selfdirve/car/test)
 
 # control
 # perception
