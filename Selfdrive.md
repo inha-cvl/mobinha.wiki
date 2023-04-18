@@ -1,4 +1,19 @@
-# car
+```mermaid
+graph TD
+  selfdrive --> manager
+  selfdrive --> message
+  selfdrive --> car 
+  selfdrive --> control
+  selfdrive --> perception
+  selfdrive --> planning
+  selfdrive --> visualize
+```
+
+# Manager
+
+# Message
+
+# Car
     .
     ├── dbc
         ├── niro ( 사용 x )
@@ -20,7 +35,7 @@
 * [Transceivers](../wiki/selfdirve/car/transceiver)
 * [Tests](../wiki/selfdirve/car/test)
 
-# control
-# perception
-# planning
-# visualize
+# Control
+# Perception
+# Planning
+# Visualize
